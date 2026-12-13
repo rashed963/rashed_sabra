@@ -1,36 +1,14 @@
+import { labEn } from "./labEn";
+
 export const copyEn = {
   landing: {
     role: "Head of Product & Technology at WIANCO",
     lede: "I started my career building AI systems. Today, I lead Product, Engineering and Quality at WIANCO, the company behind EMMA.",
     scope: "My work brings together product strategy, technology decisions and the development of the teams responsible for both.",
-    question: "When is a rule enough, where can AI help, and who should have the final say?",
-    primary: "Try a decision",
+    question: "When AI speeds up development, what else has to change before customers feel the difference?",
+    primary: "Enter the Decision Lab",
     secondary: "Read my writing",
-    label: "Illustrative scenario",
-    heading: "Which part of this purchase would you automate?",
-    request: "Purchase request",
-    recommendation: "My recommendation",
-    cases: [
-      {
-        label: "Exact match",
-        request: "Order two KB-17 keyboards.",
-        action: "Match the code against the catalogue with a rule.",
-        reason: "A catalogue lookup can verify the model. Spending approval is a separate check."
-      },
-      {
-        label: "Ambiguous request",
-        request: "I need a quiet keyboard for the office.",
-        action: "Use AI to suggest two options and ask the requester to choose.",
-        reason: "Quiet could mean silent switches or simply less noise than the current keyboard. A shortlist helps the requester clarify that preference."
-      },
-      {
-        label: "Over the limit",
-        request: "The item is confirmed. The total is €800 and my limit is €500.",
-        action: "Send the item and amount to an authorized reviewer before purchase.",
-        reason: "The request is clear. The amount exceeds the requester’s authority."
-      }
-    ],
-    view: "I automate the lookup, use AI to narrow the choices, and keep approval with the person authorized to spend.",
+    lab: labEn,
     evidence: "From my work",
     proofTitle: "Building a Product & Technology Function",
     contributions: [

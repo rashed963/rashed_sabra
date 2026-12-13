@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useRef } from "react";
+import DecisionLab from "../components/DecisionLab";
 import { Link } from "react-router-dom";
 import HumanNetworkHero from "../components/HumanNetworkHero";
 import Layout from "../components/Layout";
@@ -11,8 +12,7 @@ import "./homepage.css";
 const Index = () => {
   const { language, direction, routes, copy } = useLanguage();
   const content = copy.landing;
-  const [selected, setSelected] = useState(0);
-  const example = content.cases[selected];
+  const lab = useRef<HTMLButtonElement>(null);
   const arrow = direction === "rtl" ? "←" : "→";
 
   return (
@@ -25,31 +25,14 @@ const Index = () => {
             <div className="folio-intro"><p>{content.lede}</p><p>{content.scope}</p></div>
             <p className="folio-question">{content.question}</p>
             <div className="folio-links">
-              <a className="folio-action" href="#decision">{content.primary}<span aria-hidden="true">↓</span></a>
+              <button className="folio-action" onClick={() => lab.current?.click()}>{content.primary}<span aria-hidden="true">↓</span></button>
               <a href="#selected-thoughts">{content.secondary}</a>
             </div>
           </div>
           <HumanNetworkHero />
         </section>
 
-        <section id="decision" className="decision" aria-labelledby="beliefs-title">
-          <div className="folio-wrap">
-            <p className="folio-label">{content.label}</p>
-            <h2 id="beliefs-title">{content.heading}</h2>
-            <div className="case-choices" role="group" aria-labelledby="beliefs-title">
-              {content.cases.map((item, index) => (
-                <button key={index} type="button" aria-pressed={selected === index} aria-controls="decision-answer" onClick={() => setSelected(index)}>
-                  {item.label}
-                </button>
-              ))}
-            </div>
-            <div id="decision-answer" className="case-answer" aria-live="polite" aria-atomic="true">
-              <div><p className="folio-label">{content.request}</p><p className="request-text">{example.request}</p></div>
-              <div><p className="folio-label">{content.recommendation}</p><p className="action-text">{example.action}</p><p>{example.reason}</p></div>
-            </div>
-            <p className="folio-takeaway">{content.view}</p>
-          </div>
-        </section>
+        <DecisionLab startRef={lab} />
 
         <section id="proof-title" className="folio-wrap folio-proof" aria-labelledby="journey-title">
           <div><p className="folio-label">{content.evidence}</p><h2 id="journey-title">{content.proofTitle}</h2></div>

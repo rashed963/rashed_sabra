@@ -29,17 +29,7 @@ html[lang="en"] .folio-label { font-family: var(--font-mono); text-transform: up
 .decision { background: #f0eee5; color: #172a30; padding-block: clamp(2.6rem, 5vw, 4.6rem); }
 .decision .folio-label { color: #28645b; }
 .decision h2, .folio-proof h2 { margin-block-start: .55rem; }
-.case-choices { display: flex; flex-wrap: wrap; margin-block: 1.6rem 0; gap: .45rem; }
-.case-choices button { min-height: 44px; padding: .42rem 1.05rem; border: 1px solid #acb6aa; border-radius: 2px; background: transparent; font-weight: 550; }
-.case-choices button[aria-pressed="true"] { background: #183f3b; border-color: #183f3b; color: white; }
-.case-choices button:hover { border-color: #183f3b; }
-.case-answer, .folio-proof { display: grid; grid-template-columns: 1fr 1fr; gap: 6%; }
-.case-answer { margin-block-start: 1.65rem; padding-block: 1.6rem; border-block: 1px solid #b1b9ad; }
-.case-answer .folio-label { margin-bottom: .45rem; }
-.request-text { font-size: clamp(1.35rem, 2.2vw, 2rem); line-height: 1.4; }
-.action-text { font-size: 1.15rem; font-weight: 600; }
-.case-answer .action-text + p { color: #455951; margin-block-start: .35rem; }
-.folio-takeaway { margin-top: 1.15rem; font-weight: 500; }
+.folio-proof { display: grid; grid-template-columns: 1fr 1fr; gap: 6%; }
 .folio-proof, .folio-writing { padding-block: clamp(2.8rem, 5vw, 5rem); }
 .folio-proof { border-bottom: 1px solid var(--hairline); }
 .folio-contributions { color: #c4cfce; }
@@ -63,9 +53,7 @@ html[lang="en"] .folio-label { font-family: var(--font-mono); text-transform: up
   .folio-question { margin-block: 1.05rem; }
   .portrait-plate { grid-column: 2; grid-row: 1 / 3; width: 100%; aspect-ratio: .86; }
   .portrait-plate img { width: 85%; }
-  .case-answer, .folio-proof { grid-template-columns: 1fr; gap: 1.3rem; }
-  .case-choices { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .3rem; }
-  .case-choices button { padding-inline: .35rem; line-height: 1.35; }
+  .folio-proof { grid-template-columns: 1fr; gap: 1.3rem; }
   .writing-row { grid-template-columns: 4rem 1fr; gap: 1rem; }
   .writing-row > span { display: none; }
 }
