@@ -71,11 +71,11 @@ const journeyEn = {
     },
     {
       eyebrow: "Chapter 04 - System",
-      title: "Leading Product & Technology as one operating system",
+      title: "Leading product, engineering, and quality at WIANCO",
       time: "2026 - Present · Wianco OTT Robotics GmbH",
       body: [
-        "Today, the work brings the previous chapters together. I lead across Product Ownership, Software Development, and Quality Assurance - connecting roadmap, architecture, implementation, testing, release, and real-world operation.",
-        "The role is no longer about building one thing. It is about building and running the system that makes reliable intelligent automation possible.",
+        "I joined WIANCO as an AI software engineer in 2022 and moved into technical product management and software development leadership in 2024. In 2026 I became Head of Product & Technology.",
+        "I lead product management, software engineering, and quality assurance. When a product decision spans these teams, I assess feasibility and risk with management and work with the teams on architecture, delivery, and release readiness.",
       ],
       tags: ["Product & Technology Leadership", "Cross-functional Leadership", "AI Governance", "Intelligent Automation", "Operating Systems"],
       motif: ["Product", "Development", "Quality", "AI", "Release", "Customer value"],
@@ -170,7 +170,7 @@ const journeyAr = {
     { ...journeyEn.chapters[0], eyebrow: "الفصل 01 - الإشارة", title: "قراءة الإشارة", time: "2013 - 2021 · دمشق", context: ["أساس أكاديمي", "عمل هندسي مبكر في ML/NLP"], body: ["بدأ هذا الفصل بأساس أكاديمي في علوم الحاسوب والذكاء الاصطناعي ومعالجة اللغة الطبيعية، ثم استمر إلى عمل هندسي مبكر في ML/NLP على اللغة العربية والبيانات الاجتماعية. شمل العمل استخراج العلاقات، وتحليل المشاعر والعواطف، والبنية الدلالية، ونماذج تعلم الآلة للنص العربي غير المعياري.", "كان الانضباط التقني هو AI وNLP. أما العادة الأعمق فكانت تعلم اكتشاف البنية داخل الضجيج."], motif: ["نص عربي", "بيانات اجتماعية", "نموذج NLP", "معنى"] },
     { ...journeyEn.chapters[1], eyebrow: "الفصل 02 - الطبقة", title: "بناء الطبقة المفقودة", time: "2020 - 2023 · دارمشتات", body: ["في L-One انتقلت من النماذج إلى هندسة أقرب إلى المنتج: المحاكاة، والروبوتات، والتصور ثلاثي الأبعاد، والذكاء الاصطناعي الحواري، وبرمجيات معقدة لمستخدمين حقيقيين. تعلمت أن النموذج الأولي العامل لا يكفي؛ فالطبقة المفقودة غالباً هي الجسر بين القدرة التقنية والمنتج القابل للاستخدام.", "وعندما انضممت لاحقاً إلى Wianco، أصبحت هذه الطبقة واضحة: هيكلة المنتج، وفهم العميل، وانضباط قائمة العمل، والترجمة بين ما يحتاجه السوق وما تستطيع الهندسة بناءه."], motif: ["حاجة المستخدم", "نموذج أولي", "هندسة", "طبقة المنتج"] },
     { ...journeyEn.chapters[2], eyebrow: "الفصل 03 - الآلة", title: "تصميم الآلة التي تبني الآلة", time: "2023 - 2025 · دارمشتات", body: ["بعد بناء طبقة المنتج، أصبح القيد التالي هو النظام الهندسي نفسه. انتقل العمل إلى نماذج التشغيل، وانضباط دورات التطوير، ومعايير الشيفرة، ومسارات الجودة، والمساءلة عن التسليم.", "في هذه المرحلة أيضاً أصبح الذكاء الاصطناعي أكثر من ميزة في المنتج. أدخلت ممارسات تطوير مدعومة بالذكاء الاصطناعي، ومسارات عمل وكيلة، وسياقات منظمة للمشاريع، وأنماط مراجعة تساعد الفرق على العمل بوضوح وأدلة أفضل."], motif: ["قائمة العمل", "التطوير", "QA", "الإصدار", "التغذية الراجعة"] },
-    { ...journeyEn.chapters[3], eyebrow: "الفصل 04 - النظام", title: "قيادة المنتج والتقنية كنظام تشغيل واحد", time: "2026 - الآن · Wianco OTT Robotics GmbH", body: ["اليوم يجمع العمل الفصول السابقة معاً. أقود عبر ملكية المنتج، وتطوير البرمجيات، وضمان الجودة، رابطاً خارطة الطريق بالمعمارية والتنفيذ والاختبار والإصدار والتشغيل الفعلي.", "لم يعد الدور متعلقاً ببناء شيء واحد، بل ببناء وتشغيل النظام الذي يجعل الأتمتة الذكية الموثوقة ممكنة."], motif: ["المنتج", "التطوير", "الجودة", "AI", "الإصدار", "قيمة العميل"], current: true },
+    { ...journeyEn.chapters[3], eyebrow: "الفصل 04 - النظام", title: "قيادة المنتج والهندسة وضمان الجودة في WIANCO", time: "2026 - الآن · Wianco OTT Robotics GmbH", body: ["انضممت إلى WIANCO عام 2022 مهندساً لبرمجيات الذكاء الاصطناعي. وفي 2024 انتقلت إلى الإدارة التقنية للمنتج وقيادة تطوير البرمجيات، ثم تولّيت رئاسة إدارة المنتج والتقنية في 2026.", "أقود فرق إدارة المنتج وتطوير البرمجيات وضمان الجودة. حين يمسّ قرارٌ الفرق الثلاثة، أقيّم مع الإدارة جدواه ومخاطره وأعمل مع الفرق على التصميم وخطة التنفيذ وجاهزية الإصدار."], motif: ["المنتج", "التطوير", "الجودة", "AI", "الإصدار", "قيمة العميل"], current: true },
   ],
   turningPointsTitle: "التحولات التي غيّرت طبيعة العمل",
   turningPoints: [

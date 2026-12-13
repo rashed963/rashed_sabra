@@ -1,5 +1,10 @@
 export const copyEn = {
   common: {
+    cvTitle: "Curriculum vitae",
+    cvCurrentRole: "Current role",
+    cvFormat: "Document language and format",
+    cvFormatValue: "English · PDF",
+    cvRole: "Head of Product & Technology",
     skipToContent: "Skip to content",
     primaryNavigation: "Primary navigation",
     footerNavigation: "Footer navigation",
@@ -25,8 +30,8 @@ export const copyEn = {
   },
   home: {
     role: "Head of Product & Technology",
-    title: "I lead Product & Technology to build intelligent systems directed by people.",
-    lede: "I bring product, engineering, and practical AI experience together to turn complexity into systems that are clear, testable, and trusted.",
+    title: "I lead Product & Technology at WIANCO.",
+    lede: "My remit covers product management, software engineering, and quality assurance. I assess technical options and risks with management and turn those decisions into priorities for our teams.",
     thoughtsCta: "Explore my thinking",
     journeyCta: "Discover my journey",
     blogCta: "Explore the journal",
@@ -49,7 +54,7 @@ export const copyEn = {
     proof: [
       {
         title: "Head of Product & Technology",
-        body: "I align product, engineering, quality, and delivery around one clear operating system.",
+        body: "Since 2026, I have led the product, engineering, and quality assurance teams and worked with them on decisions that affect release readiness.",
       },
       {
         title: "AI Engineer",

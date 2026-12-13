@@ -12,12 +12,12 @@ const metadata = {
   ar: {
     title: "راشد صبرة — Head of Product & Technology",
     cvTitle: "راشد صبرة — السيرة المهنية",
-    description: "راشد صبرة يقود المنتج والتقنية ويبني أنظمة AI واضحة، قابلة للفحص، ويقودها الإنسان.",
+    description: "راشد صبرة، رئيس إدارة المنتج والتقنية في WIANCO. يكتب عن قيادة فرق المنتج والهندسة وضمان الجودة وتطبيقات الذكاء الاصطناعي.",
   },
   en: {
     title: "Rashed Sabra — Head of Product & Technology",
     cvTitle: "Rashed Sabra — Curriculum Vitae",
-    description: "Rashed Sabra leads product and technology, building clear, testable, human-directed AI systems.",
+    description: "Rashed Sabra leads Product & Technology at WIANCO and writes about product management, software engineering, quality assurance, and applied AI.",
   },
 } as const;
 

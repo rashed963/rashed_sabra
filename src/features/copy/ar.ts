@@ -1,5 +1,10 @@
 export const copyAr = {
   common: {
+    cvTitle: "السيرة المهنية",
+    cvCurrentRole: "المنصب الحالي",
+    cvFormat: "لغة الملف وصيغته",
+    cvFormatValue: "الإنجليزية · PDF",
+    cvRole: "رئيس إدارة المنتج والتقنية",
     skipToContent: "الانتقال إلى المحتوى",
     primaryNavigation: "التنقل الرئيسي",
     footerNavigation: "روابط التذييل",
@@ -25,8 +30,8 @@ export const copyAr = {
   },
   home: {
     role: "Head of Product & Technology",
-    title: "أقود Product & Technology لبناء أنظمة ذكية يقودها الإنسان.",
-    lede: "أجمع Product & Technology وSoftware Engineering بخبرة عملية في AI لأحوّل التعقيد إلى أنظمة واضحة، قابلة للفحص، وموثوقة.",
+    title: "أقود إدارة المنتج والتقنية في WIANCO.",
+    lede: "تشمل مسؤوليتي إدارة المنتج وتطوير البرمجيات وضمان الجودة. أقيّم مع الإدارة جدوى الخيارات التقنية ومخاطرها، وأترجم القرارات إلى أولويات واضحة للفرق.",
     thoughtsCta: "استكشف أفكاري",
     journeyCta: "تعرّف إلى رحلتي",
     blogCta: "تصفح المدونة",
@@ -49,7 +54,7 @@ export const copyAr = {
     proof: [
       {
         title: "Head of Product & Technology",
-        body: "أوحّد المنتج والهندسة والجودة والتسليم في نظام عمل واضح.",
+        body: "أتولى منذ 2026 قيادة فرق المنتج والهندسة وضمان الجودة، وأتابع معها القرارات التي تؤثر في جاهزية المنتج للإصدار.",
       },
       {
         title: "AI Engineer",

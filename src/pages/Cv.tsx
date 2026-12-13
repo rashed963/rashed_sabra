@@ -12,7 +12,7 @@ interface CvLocationState {
 const mobilePdfQuery = "(max-width: 767px)";
 
 const Cv = () => {
-  const { direction, routes, copy } = useLanguage();
+  const { direction, routes, copy, language } = useLanguage();
   const location = useLocation();
   const navigate = useNavigate();
   const state = location.state as CvLocationState | null;
@@ -103,11 +103,11 @@ const Cv = () => {
           <span dir={direction}>{copy.common.cvClose}</span>
         </button>
 
-        <div className="cv-dossier__identity" aria-label="Rashed Sabra curriculum vitae">
+        <div className="cv-dossier__identity" dir={direction}>
           <span aria-hidden="true" />
           <p>
-            <strong>Rashed Sabra</strong>
-            <small>Curriculum Vitae</small>
+            <strong>{siteConfig.profile.name[language]}</strong>
+            <small>{copy.common.cvTitle}</small>
           </p>
         </div>
 
@@ -115,23 +115,23 @@ const Cv = () => {
       </header>
 
       <div className="cv-dossier__body">
-        <aside className="cv-dossier__intro" aria-labelledby="cv-title">
+        <aside className="cv-dossier__intro" aria-labelledby="cv-title" dir={direction}>
           <div>
-            <p className="cv-dossier__eyebrow">Professional dossier · 2026</p>
-            <h1 id="cv-title">Product, technology, and AI leadership.</h1>
+            <p className="cv-dossier__eyebrow">{copy.common.cvTitle}</p>
+            <h1 id="cv-title">{siteConfig.profile.name[language]}</h1>
             <p className="cv-dossier__summary">
-              Roles, systems, and technical foundations behind my work.
+              {copy.home.proof[0].body}
             </p>
           </div>
 
           <dl className="cv-dossier__facts">
             <div>
-              <dt>Current focus</dt>
-              <dd>Head of Product &amp; Technology</dd>
+              <dt>{copy.common.cvCurrentRole}</dt>
+              <dd>{copy.common.cvRole} · WIANCO</dd>
             </div>
             <div>
-              <dt>Document format</dt>
-              <dd>English · PDF</dd>
+              <dt>{copy.common.cvFormat}</dt>
+              <dd>{copy.common.cvFormatValue}</dd>
             </div>
           </dl>
         </aside>
