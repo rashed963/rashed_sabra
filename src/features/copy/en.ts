@@ -1,7 +1,7 @@
 export const copyEn = {
   landing: {
     role: "Head of Product & Technology at WIANCO",
-    lede: "I lead the product, engineering and quality teams behind EMMA. We build automation software. One of the hardest decisions we face is choosing how much of a task to automate.",
+    lede: "I lead the product, engineering and quality teams behind EMMA, our automation platform. I built our product management practice to give customer needs a clearer place in engineering priorities.",
     question: "When is a rule enough, where can AI help, and who should have the final say?",
     primary: "Try a decision",
     secondary: "Read my writing",
@@ -14,13 +14,13 @@ export const copyEn = {
         label: "Exact match",
         request: "Order two KB-17 keyboards.",
         action: "Match the code against the catalogue with a rule.",
-        reason: "The item is already specified."
+        reason: "A catalogue lookup can verify the model. Spending approval is a separate check."
       },
       {
         label: "Ambiguous request",
         request: "I need a quiet keyboard for the office.",
         action: "Use AI to suggest two options and ask the requester to choose.",
-        reason: "The word “quiet” leaves room for interpretation."
+        reason: "Quiet could mean silent switches or simply less noise than the current keyboard. A shortlist helps the requester clarify that preference."
       },
       {
         label: "Over the limit",
@@ -29,9 +29,9 @@ export const copyEn = {
         reason: "The request is clear. The amount exceeds the requester’s authority."
       }
     ],
-    view: "I separate two questions. Do we know what the person wants? Do we have permission to act?",
+    view: "I automate the lookup, use AI to narrow the choices, and keep approval with the person authorized to spend.",
     evidence: "From my work",
-    proofTitle: "Building the QA practice",
+    proofTitle: "Setting quality standards before the QA team grew",
     proof: "I designed quality workflows and standards before we had a dedicated QA team. When the team grew, it had a structure it could adopt.",
     journey: "Explore my journey",
     cv: "View my CV",

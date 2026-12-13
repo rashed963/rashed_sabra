@@ -19,7 +19,7 @@ const Index = () => {
     <Layout>
       <div className="folio" dir={direction}>
         <section className="folio-wrap folio-hero" aria-labelledby="homepage-title">
-          <div>
+          <div className="hero-copy">
             <h1 id="homepage-title">{siteConfig.profile.name[language]}</h1>
             <p className="folio-role">{content.role}</p>
             <p className="folio-intro">{content.lede}</p>
