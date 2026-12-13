@@ -13,6 +13,7 @@ dist-ssr
 *.tsbuildinfo
 *.local
 .env
+/.codex-attachments/
 
 # Editor directories and files
 .vscode/*
