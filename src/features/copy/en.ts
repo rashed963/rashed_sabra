@@ -1,7 +1,8 @@
 export const copyEn = {
   landing: {
     role: "Head of Product & Technology at WIANCO",
-    lede: "I lead the product, engineering and quality teams behind EMMA, our automation platform. I built our product management practice to give customer needs a clearer place in engineering priorities.",
+    lede: "I started my career building AI systems. Today, I lead Product, Engineering and Quality at WIANCO, the company behind EMMA.",
+    scope: "My work brings together product strategy, technology decisions and the development of the teams responsible for both.",
     question: "When is a rule enough, where can AI help, and who should have the final say?",
     primary: "Try a decision",
     secondary: "Read my writing",
@@ -31,8 +32,12 @@ export const copyEn = {
     ],
     view: "I automate the lookup, use AI to narrow the choices, and keep approval with the person authorized to spend.",
     evidence: "From my work",
-    proofTitle: "Setting quality standards before the QA team grew",
-    proof: "I designed quality workflows and standards before we had a dedicated QA team. When the team grew, it had a structure it could adopt.",
+    proofTitle: "Building a Product & Technology Function",
+    contributions: [
+      { label: "Product management", text: "I established the product management function and brought customer needs into backlog decisions." },
+      { label: "Engineering", text: "I lead software development and work with the team on architecture, technical risk and release readiness." },
+      { label: "Quality", text: "I defined quality workflows and standards before we had a dedicated QA team." },
+    ],
     journey: "Explore my journey",
     cv: "View my CV",
     writing: "Latest writing",

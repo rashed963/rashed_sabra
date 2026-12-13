@@ -238,8 +238,8 @@
   #proof-of-work { scroll-margin-block-start: 5.5rem; }
 
   .site-header__inner {
-    @apply mx-auto grid min-h-[5.25rem] w-full max-w-[90rem] grid-cols-[1fr_auto] items-center gap-5 px-5 sm:px-8 lg:grid-cols-[auto_1fr_auto] lg:px-12;
-    grid-template-areas: "brand menu";
+    @apply mx-auto grid min-h-[5.25rem] w-full max-w-[90rem] grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-2 lg:gap-5 px-5 sm:px-8 lg:grid-cols-[auto_1fr_auto] lg:px-12;
+    grid-template-areas: "brand utilities menu";
   }
 
   .site-brand {
@@ -287,7 +287,7 @@
   }
 
   .site-header__utilities {
-    @apply hidden items-center justify-self-end gap-2 lg:flex;
+    @apply flex items-center justify-self-end gap-2;
     grid-area: utilities;
   }
 
@@ -1800,6 +1800,10 @@ html[dir="ltr"] .journey-timeline__stage-footer > span:last-child {
   to {
     transform: rotate(360deg);
   }
+}
+
+@media (max-width: 1023px) {
+  .site-header__utilities :is(.site-header__linkedin, .site-header__cv) { display: none; }
 }
 
 @media (max-width: 640px) {

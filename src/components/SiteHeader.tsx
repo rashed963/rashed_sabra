@@ -112,16 +112,6 @@ const SiteHeader = () => {
               </Link>
             ))}
             <Link
-              to={switchPath}
-              onClick={() => setMenuOpen(false)}
-              className="site-mobile-navigation__language"
-              aria-label={copy.common.switchLanguage}
-              lang={language === "ar" ? "en" : "ar"}
-              dir={language === "ar" ? "ltr" : "rtl"}
-            >
-              {copy.common.switchLanguageShort}
-            </Link>
-            <Link
               to={routes.cv}
               state={cvState}
               onClick={() => setMenuOpen(false)}

@@ -12,6 +12,7 @@
 html[lang="en"] .folio-hero h1 { letter-spacing: -.055em; }
 .folio-role { color: var(--signal); font-size: clamp(1rem, 1.55vw, 1.25rem); margin-block: .45rem 1.65rem; }
 .folio-intro { color: #c4cfce; max-width: 56ch; line-height: 1.72; font-size: 1.08rem; }
+.folio-intro p + p { margin-block-start: .65rem; }
 .folio-question { border-inline-start: 2px solid #d5ab70; padding-inline-start: 1rem; margin-block: 1.4rem; max-width: 42ch; font-size: clamp(1.15rem, 1.6vw, 1.38rem); line-height: 1.55; }
 .folio-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.55rem; }
 .folio-links a, .writing-head a { font-weight: 550; text-decoration: underline; text-underline-offset: .35em; text-decoration-color: #708280; }
@@ -41,7 +42,9 @@ html[lang="en"] .folio-label { font-family: var(--font-mono); text-transform: up
 .folio-takeaway { margin-top: 1.15rem; font-weight: 500; }
 .folio-proof, .folio-writing { padding-block: clamp(2.8rem, 5vw, 5rem); }
 .folio-proof { border-bottom: 1px solid var(--hairline); }
-.folio-proof > div + div > p { font-size: 1.15rem; color: #c4cfce; }
+.folio-contributions { color: #c4cfce; }
+.folio-contributions li + li { margin-block-start: .75rem; }
+.folio-contributions strong { display: block; color: #f5f2e9; }
 .folio-proof .folio-links { margin-block-start: 1rem; }
 .writing-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .writing-row { display: grid; grid-template-columns: 7rem 1fr auto; gap: 1.4rem; align-items: center; padding-block: 1.3rem; border-top: 1px solid var(--hairline); }

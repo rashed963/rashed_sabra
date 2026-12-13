@@ -22,7 +22,7 @@ const Index = () => {
           <div className="hero-copy">
             <h1 id="homepage-title">{siteConfig.profile.name[language]}</h1>
             <p className="folio-role">{content.role}</p>
-            <p className="folio-intro">{content.lede}</p>
+            <div className="folio-intro"><p>{content.lede}</p><p>{content.scope}</p></div>
             <p className="folio-question">{content.question}</p>
             <div className="folio-links">
               <a className="folio-action" href="#decision">{content.primary}<span aria-hidden="true">↓</span></a>
@@ -53,7 +53,13 @@ const Index = () => {
 
         <section id="proof-title" className="folio-wrap folio-proof" aria-labelledby="journey-title">
           <div><p className="folio-label">{content.evidence}</p><h2 id="journey-title">{content.proofTitle}</h2></div>
-          <div><p>{content.proof}</p><div className="folio-links">
+          <div>
+            <ul className="folio-contributions">
+              {content.contributions.map(item => (
+                <li key={item.label}><strong>{item.label}</strong> {item.text}</li>
+              ))}
+            </ul>
+            <div className="folio-links">
             <Link to={routes.journey + "#proof-of-work"}>{content.journey} <span aria-hidden="true">{arrow}</span></Link>
             <Link to={routes.cv} state={{ from: routes.home }}>{content.cv}</Link>
           </div></div>
