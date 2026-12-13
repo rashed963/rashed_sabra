@@ -3,8 +3,7 @@ import { useEffect, useRef } from "react";
 const lightSurfaceSelector = [
   ".paper-section",
   ".journey-closing",
-  ".homepage-beliefs",
-  ".homepage-journey",
+  ".decision",
 ].join(",");
 
 const CursorHalo = () => {

@@ -1,137 +1,76 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import HumanNetworkHero from "../components/HumanNetworkHero";
 import Layout from "../components/Layout";
 import { blogPostPath } from "../config/routes";
-import { useLanguage } from "../features/i18n/language";
+import { siteConfig } from "../config/site";
 import { getLatestBlogPosts } from "../features/blog/selectors";
+import { useLanguage } from "../features/i18n/language";
+import "./homepage.css";
 
 const Index = () => {
   const { language, direction, routes, copy } = useLanguage();
-  const posts = getLatestBlogPosts(2, language);
+  const content = copy.landing;
+  const [selected, setSelected] = useState(0);
+  const example = content.cases[selected];
+  const arrow = direction === "rtl" ? "←" : "→";
 
   return (
     <Layout>
-    <div className="homepage">
-      <section className="homepage-hero" aria-labelledby="homepage-title">
-        <HumanNetworkHero />
-
-        <div className="homepage-hero__copy">
-          <p className="homepage-role" lang="en" dir="ltr">
-            {copy.home.role}
-          </p>
-          <h1 id="homepage-title">{copy.home.title}</h1>
-          <p className="homepage-hero__lede">
-            {copy.home.lede}
-          </p>
-          <div className="homepage-actions">
-            <a className="homepage-button homepage-button--primary" href="#selected-thoughts">
-              {copy.home.thoughtsCta}
-            </a>
-            <Link className="homepage-button" to={routes.journey}>
-              {copy.home.journeyCta}
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="homepage-beliefs" aria-labelledby="beliefs-title">
-        <div className="homepage-beliefs__inner">
-          <div className="homepage-beliefs__heading">
-            <p className="homepage-index">{copy.home.beliefsIndex}</p>
-            <h2 id="beliefs-title">{copy.home.beliefsTitle}</h2>
-            <p>{copy.home.beliefsSubtitle}</p>
-          </div>
-
-          <div className="homepage-beliefs__list">
-            {copy.home.beliefs.map((belief, index) => (
-              <article key={belief} className="homepage-belief">
-                <b>{String(index + 1).padStart(2, "0")}</b>
-                <p>{belief}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="homepage-thoughts" id="selected-thoughts" aria-labelledby="thoughts-title">
-        <div className="homepage-section-head">
+      <div className="folio" dir={direction}>
+        <section className="folio-wrap folio-hero" aria-labelledby="homepage-title">
           <div>
-            <p className="homepage-index">{copy.home.thoughtsIndex}</p>
-            <h2 id="thoughts-title">{copy.home.thoughtsTitle}</h2>
+            <h1 id="homepage-title">{siteConfig.profile.name[language]}</h1>
+            <p className="folio-role">{content.role}</p>
+            <p className="folio-intro">{content.lede}</p>
+            <p className="folio-question">{content.question}</p>
+            <div className="folio-links">
+              <a className="folio-action" href="#decision">{content.primary}<span aria-hidden="true">↓</span></a>
+              <a href="#selected-thoughts">{content.secondary}</a>
+            </div>
           </div>
-          <Link to={routes.blog} className="homepage-text-link">
-            {copy.home.allThoughtsCta}
-          </Link>
-        </div>
+          <HumanNetworkHero />
+        </section>
 
-        <div className="homepage-articles">
-          {posts.map((post) => (
-            <Link key={post.slug} to={blogPostPath(post.slug, language)} className="homepage-article">
-              <div className="homepage-article__image">
-                <img src={post.image} alt="" width="1440" height="768" />
-              </div>
-              <div className="homepage-article__copy">
-                <div className="homepage-article__meta">
-                  <span>{post.tag}</span>
-                  <span>{post.readTime} {copy.common.readLabel}</span>
-                </div>
-                <h3>{post.title}</h3>
-                <p>{post.excerpt}</p>
-                <span className="homepage-article__arrow" aria-hidden="true">
-                  {direction === "rtl" ? "←" : "→"}
-                </span>
-              </div>
+        <section id="decision" className="decision" aria-labelledby="beliefs-title">
+          <div className="folio-wrap">
+            <p className="folio-label">{content.label}</p>
+            <h2 id="beliefs-title">{content.heading}</h2>
+            <div className="case-choices" role="group" aria-labelledby="beliefs-title">
+              {content.cases.map((item, index) => (
+                <button key={index} type="button" aria-pressed={selected === index} aria-controls="decision-answer" onClick={() => setSelected(index)}>
+                  {item.label}
+                </button>
+              ))}
+            </div>
+            <div id="decision-answer" className="case-answer" aria-live="polite" aria-atomic="true">
+              <div><p className="folio-label">{content.request}</p><p className="request-text">{example.request}</p></div>
+              <div><p className="folio-label">{content.recommendation}</p><p className="action-text">{example.action}</p><p>{example.reason}</p></div>
+            </div>
+            <p className="folio-takeaway">{content.view}</p>
+          </div>
+        </section>
+
+        <section id="proof-title" className="folio-wrap folio-proof" aria-labelledby="journey-title">
+          <div><p className="folio-label">{content.evidence}</p><h2 id="journey-title">{content.proofTitle}</h2></div>
+          <div><p>{content.proof}</p><div className="folio-links">
+            <Link to={routes.journey + "#proof-of-work"}>{content.journey} <span aria-hidden="true">{arrow}</span></Link>
+            <Link to={routes.cv} state={{ from: routes.home }}>{content.cv}</Link>
+          </div></div>
+        </section>
+
+        <section className="folio-wrap folio-writing" id="selected-thoughts" aria-labelledby="thoughts-title">
+          <div className="writing-head"><h2 id="thoughts-title">{content.writing}</h2><Link to={routes.blog}>{content.archive} <span aria-hidden="true">{arrow}</span></Link></div>
+          {getLatestBlogPosts(2, language).map(post => (
+            <Link className="writing-row" key={post.slug} to={blogPostPath(post.slug, language)}>
+              <img src={post.image} alt="" width="144" height="96" loading="lazy" />
+              <div><p className="folio-label">{post.date} · {post.readTime} {copy.common.readLabel}</p><h3>{post.title}</h3></div>
+              <span aria-hidden="true">{arrow}</span>
             </Link>
           ))}
-        </div>
-      </section>
-
-      <section className="homepage-future" aria-labelledby="future-title">
-        <div className="homepage-stars homepage-stars--one" aria-hidden="true" />
-        <div className="homepage-stars homepage-stars--two" aria-hidden="true" />
-        <div className="homepage-future__inner">
-          <p>{copy.home.futureEyebrow}</p>
-          <h2 id="future-title">
-            {copy.home.futureLines.map((line) => <span key={line}>{line}</span>)}
-          </h2>
-        </div>
-      </section>
-
-      <section className="homepage-proof" aria-labelledby="proof-title">
-        <div className="homepage-proof__inner">
-          <p className="homepage-index">{copy.home.proofIndex}</p>
-          <h2 id="proof-title">{copy.home.proofTitle}</h2>
-          <div className="homepage-proof__list">
-            {copy.home.proof.map((item, index) => (
-              <article key={item.title} className="homepage-proof__row">
-                <b>{String(index + 1).padStart(2, "0")}</b>
-                <strong lang="en" dir="ltr">
-                  {item.title}
-                </strong>
-                <p>{item.body}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="homepage-journey" aria-labelledby="journey-title">
-        <div className="homepage-journey__inner">
-          <div>
-            <p className="homepage-index">{copy.home.journeyIndex}</p>
-            <h2 id="journey-title">{copy.home.journeyTitle}</h2>
-            <p>
-              {copy.home.journeyBody}
-            </p>
-          </div>
-          <Link className="homepage-button homepage-button--light" to={routes.journey}>
-            {copy.home.journeyCta}
-          </Link>
-        </div>
-      </section>
-    </div>
+        </section>
+      </div>
     </Layout>
   );
 };
-
 export default Index;

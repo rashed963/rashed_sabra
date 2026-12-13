@@ -1,4 +1,43 @@
 export const copyEn = {
+  landing: {
+    role: "Head of Product & Technology at WIANCO",
+    lede: "I lead the product, engineering and quality teams behind EMMA. We build automation software. One of the hardest decisions we face is choosing how much of a task to automate.",
+    question: "When is a rule enough, where can AI help, and who should have the final say?",
+    primary: "Try a decision",
+    secondary: "Read my writing",
+    label: "Illustrative scenario",
+    heading: "Which part of this purchase would you automate?",
+    request: "Purchase request",
+    recommendation: "My recommendation",
+    cases: [
+      {
+        label: "Exact match",
+        request: "Order two KB-17 keyboards.",
+        action: "Match the code against the catalogue with a rule.",
+        reason: "The item is already specified."
+      },
+      {
+        label: "Ambiguous request",
+        request: "I need a quiet keyboard for the office.",
+        action: "Use AI to suggest two options and ask the requester to choose.",
+        reason: "The word “quiet” leaves room for interpretation."
+      },
+      {
+        label: "Over the limit",
+        request: "The item is confirmed. The total is €800 and my limit is €500.",
+        action: "Send the item and amount to an authorized reviewer before purchase.",
+        reason: "The request is clear. The amount exceeds the requester’s authority."
+      }
+    ],
+    view: "I separate two questions. Do we know what the person wants? Do we have permission to act?",
+    evidence: "From my work",
+    proofTitle: "Building the QA practice",
+    proof: "I designed quality workflows and standards before we had a dedicated QA team. When the team grew, it had a structure it could adopt.",
+    journey: "Explore my journey",
+    cv: "View my CV",
+    writing: "Latest writing",
+    archive: "All articles"
+  },
   common: {
     cvTitle: "Curriculum vitae",
     cvCurrentRole: "Current role",

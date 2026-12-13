@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import Layout from "../components/Layout";
 import { siteConfig } from "../config/site";
 import { useLanguage } from "../features/i18n/language";
@@ -16,6 +16,13 @@ const Journey = () => {
   const { language, routes } = useLanguage();
   const journey = getJourneyNarrative(language);
   const [activeChapter, setActiveChapter] = useState(0);
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (hash === "#proof-of-work") {
+      document.getElementById("proof-of-work")?.scrollIntoView({ behavior: "instant" });
+    }
+  }, [hash]);
 
   useEffect(() => {
     const chapters = Array.from(
