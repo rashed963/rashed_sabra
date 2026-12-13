@@ -1,7 +1,7 @@
 export const labEn = {
   title: "The Decision Lab",
   episode: "Episode 01 — The AI Productivity Paradox",
-  headline: "Your developers are twice as fast. Why are your customers waiting longer?",
+  headline: "Development time dropped by 46%. Why are customers waiting longer?",
   subtitle: "Three decisions. One engineering organization. Explore what happens when AI accelerates development faster than the organization can adapt.",
   note: "Fictional scenario and metrics · 2–3 minutes",
   start: "Start episode", restart: "Restart", previous: "Previous", next: "Next", finish: "See my decisions",
