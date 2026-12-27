@@ -6,15 +6,20 @@ import { getBlogPostBySlug } from "../features/blog/selectors";
 
 const renderInline = (text: string) =>
   text
-    .split(/(\*\*.+?\*\*)/g)
+    .split(/(\*\*.+?\*\*|\[[^\]\n]+\]\(https:\/\/[^\s)]+\))/g)
     .filter(Boolean)
-    .map((part, index) =>
-      part.startsWith("**") && part.endsWith("**") ? (
-        <strong key={index}>{part.slice(2, -2)}</strong>
-      ) : (
-        part
-      ),
-    );
+    .map((part, index) => {
+      if (part.startsWith("**") && part.endsWith("**")) {
+        return <strong key={index}>{part.slice(2, -2)}</strong>;
+      }
+      const link = part.match(/^\[([^\]\n]+)\]\((https:\/\/[^\s)]+)\)$/);
+      if (!link) return part;
+      return (
+        <a key={index} href={link[2]} className="underline underline-offset-4">
+          {link[1]}
+        </a>
+      );
+    });
 
 const renderBlock = (block: string, index: number) => {
   const headingMatch = block.match(/^(#{1,3})\s+(.+)$/);
